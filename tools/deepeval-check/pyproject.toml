@@ -10,7 +10,7 @@ version = "0.1.0"
 description = "DeepEval's checks on raglab's local judge, fenced in a project of its own (S5, D4)."
 requires-python = ">=3.13,<3.14"
 dependencies = [
-    "deepeval==4.3.1",
+    "deepeval==4.3.5",
     "raglab",
 ]
 
