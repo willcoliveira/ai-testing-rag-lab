@@ -18,11 +18,13 @@ updates:
       python-minor-patch:
         patterns: ["*"]
         update-types: ["minor", "patch"]
-    # pypdf 6.20.0 to 6.21.2 change plain text extraction and fail the corpus build's checks; their
-    # advisories are skipped in `make audit` until the review date (the Makefile, AUDIT_SKIP)
+    # fpdf2 2.9.0 renders the corpus PDF differently, so tests/unit/test_corpus_build.py's rebuild
+    # no longer matches the committed corpus (tried 2026-12-22); taking it means re-rendering the
+    # corpus on purpose, a maintainer's decision. (pypdf 6.20.0 to 6.21.4, ignored before for their
+    # text extraction, are moot: 7.4.0 extracts correctly and is locked.)
     ignore:
-      - dependency-name: pypdf
-        versions: ["6.20.0", "6.20.1", "6.21.0", "6.21.1", "6.21.2"]
+      - dependency-name: fpdf2
+        versions: ["2.9.0"]
   # S5: the DeepEval tool project (tools/deepeval-check), with its own lock. A DeepEval bump comes as
   # a PR of its own, kept out of the group, so its checks are re-run before it merges
   # (make deepeval-test, then make deepeval-check in a judge session).
@@ -41,8 +43,8 @@ updates:
         exclude-patterns: ["deepeval"]
         update-types: ["minor", "patch"]
     ignore:
-      - dependency-name: pypdf
-        versions: ["6.20.0", "6.20.1", "6.21.0", "6.21.1", "6.21.2"]
+      - dependency-name: fpdf2
+        versions: ["2.9.0"]
   - package-ecosystem: pip
     directory: /.github
     schedule:

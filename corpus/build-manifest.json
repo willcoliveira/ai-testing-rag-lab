@@ -3,8 +3,8 @@
   "build_date": "2026-10-06",
   "libraries": {
     "fpdf2": "2.8.9",
-    "pillow": "12.3.0",
-    "pypdf": "6.19.0",
+    "pillow": "13.0.0",
+    "pypdf": "7.4.0",
     "freetype2": "2.14.3"
   },
   "platform": "darwin-arm64",
@@ -19,7 +19,7 @@
       "source_sha256": "4bf93a9ceb1ef0e54b3dd00e25566430677b6ff131dd4d319275a9c9444d7463",
       "sha256": "deb954d4cfa311d1082ca3c00de5768d190832530c0dda915b5a18b40df5c0d5",
       "pages": 4,
-      "text_sha256": "9b213b286bfb204df61e2dde3801ef3c3311f4dbaa08810b92948614378f2f97"
+      "text_sha256": "223f51b40f98b0f637ede3ba2ae64e37d0ce897633e59921e62512ab226bbc9d"
     },
     {
       "path": "corpus/tenant-a/mfa-standard.html",

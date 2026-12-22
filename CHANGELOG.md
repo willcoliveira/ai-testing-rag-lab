@@ -5,6 +5,18 @@ One line per change, newest first, grouped by release. Each pull request adds it
 
 ## Unreleased
 
+- Dependencies brought current on 2026-12-22, in the same pull request (Dependabot's #36 and #41
+  to #46 folded in): Pillow 13.0.0 (fastembed 0.10.0 now allows it) and pypdf 7.4.0 (it extracts
+  the wrapped table cell as "the account" again; 6.21.4 still read "theaccount"), which fix every
+  one of the fifty-nine advisories `make audit` skipped, so the Pillow and pypdf exceptions end and
+  AUDIT_SKIP keeps only GHSA-rr9w-vmjp-9cg9 (Pillow ImageMath, medium, no fixed version; raglab
+  calls no ImageMath), review by 2027-01-22. Also fastapi 0.168.1, starlette 1.10.0, fastembed
+  0.10.0, httpx 0.29.0, numpy 2.5.5, OpenTelemetry 1.46.1, pyyaml 6.0.5, uvicorn 0.57.0, pytest
+  9.2.0, ruff 0.17.7, types-pyyaml, deepeval 4.3.7 in the DeepEval tool, filelock 4.6.1 and the
+  other transitive packages in both locks, uv 0.13.9 in CI and actions/setup-python 7.1.0. fpdf2
+  stays at 2.8.9: 2.9.0 renders a different corpus PDF, so it joins Dependabot's ignore lists in
+  place of the pypdf versions. The corpus rebuild is byte-identical; its manifest and the chunk
+  inventory record the new library versions, and the PDF's extracted-text hash moves with pypdf 7.
 - The dependency pull request planned for 2026-10-28, made on 2026-10-31: fastapi 0.146.0,
   starlette 1.9.0 and ruff 0.17.1 (the versions Dependabot's #31 proposed), the
   googleapis-common-protos cooldown constraint dropped from both projects (1.76.0 locked), and the

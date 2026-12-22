@@ -5,8 +5,8 @@
     "overlap": 1
   },
   "tools": {
-    "pypdf": "6.19.0",
-    "pyyaml": "6.0.3",
+    "pypdf": "7.4.0",
+    "pyyaml": "6.0.5",
     "pytesseract": "0.3.13",
     "tesseract": "5.5.3"
   },
