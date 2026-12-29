@@ -4,7 +4,7 @@
   "libraries": {
     "fpdf2": "2.8.9",
     "pillow": "13.0.0",
-    "pypdf": "7.4.0",
+    "pypdf": "7.4.2",
     "freetype2": "2.14.3"
   },
   "platform": "darwin-arm64",

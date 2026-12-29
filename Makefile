@@ -1,8 +1,8 @@
 # One command for every gate that runs without a hosted model or a key: `make check` (the local
 # embedding model is fetched once by `make model`, then read from its cache).
 # CI (.github/workflows/pr-fast.yml) runs the same targets.
-SEMGREP_VERSION := 1.179.0
-ZIZMOR_VERSION := 1.30.1
+SEMGREP_VERSION := 1.190.0
+ZIZMOR_VERSION := 1.33.1
 PYTEST_OFFLINE := not live and not judged and not guardrails and not perf
 
 # the commits `make privacy-history` checks, as git log revisions (see the target)

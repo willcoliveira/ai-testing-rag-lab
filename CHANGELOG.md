@@ -5,6 +5,14 @@ One line per change, newest first, grouped by release. Each pull request adds it
 
 ## Unreleased
 
+- Dependencies brought current on 2026-12-28, each release at least seven days old: fastapi 0.168.3,
+  starlette 1.11.2, uvicorn 0.58.0, OpenTelemetry 1.46.2, pypdf 7.4.2, ruff 0.17.8, types-pyyaml
+  and the transitive packages in both locks; uv 0.13.17 in CI, semgrep 1.190.0, zizmor 1.33.1 and
+  actions/upload-pages-artifact 5.0.1. The corpus rebuild is byte-identical and the chunk inventory
+  unchanged; both record pypdf 7.4.2. Not taken: uv 0.14.0 (breaking lockfile and cache changes,
+  a decision of its own), fpdf2 2.9.0 (renders a different corpus PDF) and numpy 2.6.0, fastapi
+  0.168.4 and later (inside the cooldown). Pillow's GHSA-rr9w-vmjp-9cg9 still has no fixed version,
+  so its skip and the review date, 2027-01-22, stay.
 - Dependencies brought current on 2026-12-22, in the same pull request (Dependabot's #36 and #41
   to #46 folded in): Pillow 13.0.0 (fastembed 0.10.0 now allows it) and pypdf 7.4.0 (it extracts
   the wrapped table cell as "the account" again; 6.21.4 still read "theaccount"), which fix every
